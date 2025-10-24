@@ -82,7 +82,7 @@ module uart_pl011_tb();
             PENABLE = 0;
             PWRITE = 0;
             PADDR <= addr; #1
-            data = PRDATA; #1
+            data <= PRDATA; #1
             @(posedge PCLK);
             PENABLE = 1;
             #5000;
@@ -130,3 +130,4 @@ module uart_pl011_tb();
 
 
 endmodule
+
