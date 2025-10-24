@@ -29,7 +29,7 @@ module uart_pl011_tb();
         .PRDATA(PRDATA),
         .UARTTXD(UARTTXD),
         .nSIROUT(nSIROUT),
-        .UARTRXD(UARTRXD).
+        .UARTRXD(UARTRXD),
         .SIRIN(SIRIN));
 
 
@@ -126,6 +126,7 @@ module uart_pl011_tb();
         $dumpfile("uart_pl001_tb.vcd");
         $dumpvars(0, uart_pl001_tb);
     end
+
 
 
 endmodule
